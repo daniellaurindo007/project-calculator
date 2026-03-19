@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+     <title>Document</title>
+</head>
+<body>
+    
+    <h1>Calculadora Simples</h1>
+    <div>
+    <input type="text" id="result" readonly>
+
+    <br><br>
+
+    <input type="button" id="apagar" value="c" onclick="apagar()">
+    <input class="button" type="button" id="parentese" value="( )" onclick="apagar()">
+    <input class="button" type="button" id="porcento" value="%" onclick="apagar()">
+    <input class="button" type="button" id="div" value="÷" onclick="apagar()">
+
+
+
+        <br><br>
+
+    <input class="button2" type="button" value="1" onclick="adicionarNumero(1)">
+    <input class="button2" type="button" value="2" onclick="adicionarNumero(2)">
+    <input class="button2" type="button" value="3" onclick="adicionarNumero(3)">
+    <input class="button" type="button" id="vezes" value="X" onclick="apagar()">
+
+    
+
+
+    <br><br>
+
+    <input class="button2" type="button" value="4" onclick="adicionarNumero(4)">
+    <input class="button2" type="button" value="5" onclick="adicionarNumero(5)">
+    <input class="button2" type="button" value="6" onclick="adicionarNumero(6)">
+    <input class="button" type="button" id="menos" value="-" onclick="apagar()">
+
+
+    <br><br>
+
+    <input class="button2" type="button" value="7" onclick="adicionarNumero(7)">
+    <input class="button2" type="button" value="8" onclick="adicionarNumero(8)">
+    <input class="button2" type="button" value="9" onclick="adicionarNumero(9)">
+    <input class="button" type="button" id="soma" value="+" onclick="adicionarNumero('+')">
+
+
+    <br><br>
+
+    <input class="button2" type="button" id="mais-menos" value="+/-" onclick="apagar()">
+    <input class="button2" type="button" value="0" onclick="adicionarNumero(0)">
+    <input class="button2" type="button" id="virgula" value="," onclick="apagar()">
+    <input  type="button" id="result-igual" value="=" onclick="result()">
+
+    </div>
+    <br><br>
+
+
+
+    <script>
+        function adicionarNumero(numero) {
+            let visor = document.getElementById("result");
+            visor.value = visor.value + numero;
+        }
+
+        function result() {
+            let visor = document.getElementById("result");
+            visor.value = eval(visor.value);
+        }
+
+        function apagar() {
+            let visor = document.getElementById("result");
+            visor.value = "";
+        }
+    </script>
+
+</body>
+
+</html>
